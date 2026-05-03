@@ -51,7 +51,7 @@
     "run-sequence": "^2.0.0",
     "standard": "10.0.2",
     "tap": "^10.7.0",
-    "uuid": "3.1.0"
+    "uuid": "14.0.0"
   },
   "standard": {
     "parser": "babel-eslint"
